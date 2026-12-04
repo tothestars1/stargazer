@@ -1,0 +1,130 @@
+/* Stargazer: the Aura palette (as in Ptyxis's Aura theme) on top of libadwaita, as in Comet
+   and Cueless. Sizes follow the approved sketch; text sizes are relative (em) so they follow
+   the GNOME text scale. */
+
+:root {
+  --window-bg-color: #15141b;
+  --window-fg-color: #edecee;
+  --view-bg-color: #15141b;
+  --view-fg-color: #edecee;
+  --headerbar-bg-color: #15141b;
+  --headerbar-fg-color: #edecee;
+  --headerbar-backdrop-color: #15141b;
+  --headerbar-shade-color: rgba(0, 0, 0, 0.36);
+  --card-bg-color: #1e1c27;
+  --card-fg-color: #edecee;
+  --dialog-bg-color: #1b1924;
+  --dialog-fg-color: #edecee;
+  --popover-bg-color: #1b1924;
+  --popover-fg-color: #edecee;
+  --accent-bg-color: #a277ff;
+  --accent-fg-color: #15141b;
+  --accent-color: #a277ff;
+  --destructive-bg-color: #ff6767;
+  --destructive-fg-color: #15141b;
+  --destructive-color: #ff6767;
+  --success-bg-color: #61ffca;
+  --success-fg-color: #15141b;
+  --success-color: #61ffca;
+  --warning-bg-color: #ffca85;
+  --warning-fg-color: #15141b;
+  --warning-color: #ffca85;
+  --error-bg-color: #ff6767;
+  --error-fg-color: #15141b;
+  --error-color: #ff6767;
+}
+
+/* Every label whose text changes gets room above and below: GTK repaints only a label's own
+   box, and at a 1.16 text scale tall digits reached past it (found in Cueless). */
+.num { font-feature-settings: "tnum"; padding: 2px 0; }
+.dim { color: #8b8a95; }
+.soft { color: #bdbcc6; }
+.problem { color: #ff6767; }
+.brand { font-weight: 700; }
+
+/* Header: tabs with counts, the Recording pill */
+headerbar { border-bottom: 1px solid #2c2938; box-shadow: none; }
+button.sg-tab { min-height: 34px; padding: 0 12px; border-radius: 8px; background: transparent; color: #9d9ca8; font-weight: 500; box-shadow: none; }
+button.sg-tab:hover { background: rgba(255, 255, 255, 0.04); color: #edecee; }
+button.sg-tab:checked { background: #2a2836; color: #edecee; font-weight: 600; }
+.sg-badge { min-width: 20px; min-height: 20px; padding: 0 6px; border-radius: 99px; background: #2a2836; color: #bdbcc6; font-size: 0.75em; font-weight: 700; font-feature-settings: "tnum"; }
+button.sg-tab:checked .sg-badge { background: #a277ff; color: #15141b; }
+button.status-pill { min-height: 30px; padding: 0 12px; border-radius: 99px; background: #1e1c27; border: 1px solid #2c2938; font-size: 0.9em; font-weight: normal; box-shadow: none; }
+button.status-pill:hover { background: #262331; }
+.dot { min-width: 8px; min-height: 8px; border-radius: 99px; background: #6d6d6d; }
+.dot.mint { background: #61ffca; }
+
+/* Cards on top of each tab */
+.section-card { background: #1e1c27; border: 1px solid #2c2938; border-radius: 12px; padding: 14px 16px; }
+.card-title { font-size: 0.8em; color: #9d9ca8; }
+.card-value { font-size: 1.45em; font-weight: 700; font-feature-settings: "tnum"; padding: 2px 0; }
+.card-value.mint { color: #61ffca; }
+.card-value.purple { color: #a277ff; }
+.card-value.peach { color: #ffca85; }
+.card-big { font-size: 1.05em; font-weight: 600; padding: 2px 0; }
+.card-note { font-size: 0.8em; color: #9d9ca8; padding: 1px 0; }
+
+/* Toolbar: search, segmented buttons, switch, the app filter chip */
+entry.sg-search { min-height: 36px; border-radius: 8px; background: #1e1c27; box-shadow: inset 0 0 0 1px #2c2938; }
+entry.sg-search:focus-within { box-shadow: inset 0 0 0 1px #a277ff; outline: none; }
+.segmented { background: #1e1c27; border: 1px solid #2c2938; border-radius: 8px; padding: 3px; }
+.segmented > button { min-height: 28px; padding: 0 12px; border-radius: 6px; background: transparent; color: #9d9ca8; font-weight: normal; box-shadow: none; }
+.segmented > button:hover { color: #edecee; }
+.segmented > button:checked { background: #2f2c3d; color: #edecee; }
+switch { background: #3a3648; }
+switch:checked { background: #a277ff; }
+switch > slider { background: #ffffff; }
+.toggle-label { color: #bdbcc6; font-size: 0.93em; }
+button.app-chip { min-height: 30px; padding: 0 10px 0 12px; border-radius: 99px; border: 1px solid #a277ff; background: rgba(162, 119, 255, 0.18); font-weight: normal; box-shadow: none; }
+button.app-chip:hover { background: rgba(162, 119, 255, 0.28); }
+
+/* The tables: a rounded frame, a header row, rows with a thin line between them */
+.sg-table { border: 1px solid #2c2938; border-radius: 12px; background: #15141b; }
+.sg-header { background: #1b1924; min-height: 38px; padding: 0 16px; font-size: 0.8em; font-weight: 600; color: #9d9ca8; }
+button.sg-sort { padding: 0; min-height: 30px; background: transparent; color: #9d9ca8; font-weight: 600; box-shadow: none; }
+button.sg-sort:hover { color: #edecee; }
+button.sg-sort.sorted { color: #edecee; }
+listview.sg-list { background: transparent; }
+listview.sg-list > row { padding: 0; border-top: 1px solid #24222e; background: transparent; }
+listview.sg-list > row:hover { background: rgba(255, 255, 255, 0.025); }
+listview.sg-list > row:selected { background: transparent; }
+listview.sg-list > row:focus-visible { outline: 1px solid rgba(162, 119, 255, 0.6); outline-offset: -1px; }
+.sg-row { min-height: 50px; padding: 4px 16px; font-size: 0.9em; }
+.sg-row label { padding: 2px 0; }
+.sg-row .sub { font-size: 0.9em; color: #8b8a95; }
+.sg-row.net { background: rgba(255, 202, 133, 0.06); }
+.sg-row.child { background: rgba(255, 255, 255, 0.025); }
+.group-arrow { color: #8b8a95; }
+.sg-row.group:hover .group-arrow { color: #EDECEE; }
+.app-name { font-weight: 600; }
+.app-name.system { font-style: italic; color: #9d9ca8; font-weight: 600; }
+.dir-out { color: #bdbcc6; }
+.dir-in { color: #ffca85; }
+.quiet { color: #8b8a95; }
+.placeholder { color: #9d9ca8; font-size: 0.9em; padding: 28px 16px; }
+
+/* Recent: day headers and the notes where the record has a gap */
+.day-row { min-height: 34px; padding: 0 16px; background: #1b1924; }
+.day-row .day-label { font-weight: 700; font-size: 0.85em; padding: 2px 0; }
+.day-row .day-count { font-size: 0.8em; color: #8b8a95; padding: 2px 0; }
+.gap-row { min-height: 34px; padding: 0 16px; font-size: 0.85em; color: #9d9ca8; background: repeating-linear-gradient(135deg, rgba(255, 255, 255, 0.015) 0 8px, transparent 8px 16px); }
+
+/* Chips: country codes, LAN, PC, and who can connect */
+.chip { min-width: 28px; min-height: 20px; padding: 0 5px; border-radius: 5px; font-size: 0.75em; font-weight: 700; background: #2a2836; color: #bdbcc6; }
+.chip.lan { background: rgba(255, 202, 133, 0.14); color: #ffca85; }
+.chip.pc { background: rgba(97, 255, 202, 0.12); color: #61ffca; }
+.chip.wide { padding: 0 8px; font-weight: 600; font-size: 0.8em; }
+
+/* An app without an icon gets its first letter on a colored square */
+.glyph { min-width: 24px; min-height: 24px; border-radius: 7px; font-size: 0.75em; font-weight: 700; color: #15141b; font-style: normal; }
+.glyph.g0 { background: #82e2ff; }
+.glyph.g1 { background: #ffca85; }
+.glyph.g2 { background: #61ffca; }
+.glyph.g3 { background: #f694ff; }
+.glyph.g4 { background: #a277ff; }
+.glyph.g-system { background: #4a4658; color: #bdbcc6; }
+
+/* Footer under each table */
+.footer { font-size: 0.8em; color: #8b8a95; }
+.footer label { padding: 2px 0; }
+button.footer-button { min-height: 26px; padding: 0 10px; font-size: 0.95em; }

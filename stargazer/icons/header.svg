@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <!-- The header's small copy of the app icon: bolder beam and probe so it reads at 22 px -->
+  <rect x="8" y="8" width="112" height="112" rx="28" fill="#110f18"/>
+  <path d="M60 62 89 37" fill="none" stroke="#61ffca" stroke-width="7" stroke-linecap="round" stroke-dasharray="1 11"/>
+  <path d="M97 17l3.5 8.5 8.5 3.5-8.5 3.5-3.5 8.5-3.5-8.5-8.5-3.5 8.5-3.5z" fill="#61ffca"/>
+  <path d="M39 84 23 101M49 85l14 13" fill="none" stroke="#6d6d7a" stroke-width="4.5" stroke-linecap="round"/>
+  <rect x="60" y="95" width="12" height="7" rx="2" transform="rotate(42 66 98.5)" fill="#ffca85"/>
+  <rect x="34" y="72" width="17" height="14" rx="3" fill="#4a4658"/>
+  <ellipse cx="50" cy="70" rx="25" ry="10" transform="rotate(49 50 70)" fill="#a277ff"/>
+  <ellipse cx="50" cy="70" rx="14" ry="4.5" transform="rotate(49 50 70)" fill="#c9b0ff"/>
+  <path d="M50 70 57 64" stroke="#edecee" stroke-width="3.5" stroke-linecap="round"/>
+</svg>

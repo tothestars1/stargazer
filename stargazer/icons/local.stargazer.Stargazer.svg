@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <!-- Stargazer: a little probe beaming a dotted line to a star (Aura colors) -->
+  <rect x="8" y="8" width="112" height="112" rx="28" fill="#15141b"/>
+  <rect x="8.5" y="8.5" width="111" height="111" rx="27.5" fill="none" stroke="#2c2938"/>
+  <path d="M60 62 89 37" fill="none" stroke="#61ffca" stroke-width="7" stroke-linecap="round" stroke-dasharray="1 11"/>
+  <path d="M97 17l3.5 8.5 8.5 3.5-8.5 3.5-3.5 8.5-3.5-8.5-8.5-3.5 8.5-3.5z" fill="#61ffca"/>
+  <path d="M39 84 23 101M49 85l14 13" fill="none" stroke="#6d6d7a" stroke-width="3.5" stroke-linecap="round"/>
+  <rect x="60" y="95" width="12" height="7" rx="2" transform="rotate(42 66 98.5)" fill="#ffca85"/>
+  <rect x="35" y="73" width="16" height="13" rx="3" fill="#4a4658"/>
+  <ellipse cx="50" cy="70" rx="24" ry="9.5" transform="rotate(49 50 70)" fill="#a277ff"/>
+  <ellipse cx="50" cy="70" rx="14" ry="4.5" transform="rotate(49 50 70)" fill="#c9b0ff"/>
+  <path d="M50 70 57 64" stroke="#edecee" stroke-width="3" stroke-linecap="round"/>
+</svg>
